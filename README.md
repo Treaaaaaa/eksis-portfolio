@@ -26,7 +26,7 @@ IAN/
     ├── js/
     │   └── main.js          # Logika interaktif & koneksi Supabase
     └── img/
-        └── profile.svg      # Avatar profil
+        └── profile.webp     # Foto profil teroptimasi
 ```
 
 ## Menjalankan Proyek Secara Lokal
