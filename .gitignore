@@ -1,0 +1,15 @@
+# Environment Variables & Secrets
+.env
+.env*.local
+
+# Editor & Operating System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cache, logs & deployment artifacts
+.vercel/
+.taste-skill/
+*.log
