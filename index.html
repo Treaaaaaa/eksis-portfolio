@@ -16,8 +16,11 @@
   <header class="site-header">
     <div class="container">
       <nav class="navbar" aria-label="Navigasi Utama">
-        <a href="#hero" class="brand">Muhammad Ridho Alfiansyah</a>
-        
+        <a href="#hero" class="brand">
+          <span class="brand-mark" aria-hidden="true">MR</span>
+          <span class="brand-name">Muhammad Ridho Alfiansyah</span>
+        </a>
+
         <ul class="nav-links" id="nav-links">
           <li><a href="#about">Tentang</a></li>
           <li><a href="#skills">Keahlian</a></li>
@@ -29,7 +32,7 @@
           <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="Ganti tema" title="Ganti tema">
             <i id="theme-icon" class="fa-solid fa-moon"></i>
           </button>
-          
+
           <button id="mobile-toggle" class="mobile-toggle" type="button" aria-label="Buka menu">&#9776;</button>
         </div>
       </nav>
@@ -40,29 +43,50 @@
     <!-- 2. Hero Section -->
     <section id="hero">
       <div class="container">
-        <div class="grid-2">
+        <div class="hero-grid">
           <div class="hero-content">
             <h1>Junior Fullstack Developer</h1>
-            <p>Project portofolio untuk program EKSIS 2026.</p>
+            <p class="hero-lead">Project portofolio untuk program EKSIS 2026.</p>
+
             <div class="hero-actions">
               <a href="#projects" class="btn">Lihat Project</a>
               <a href="#contact" class="btn-link">Kirim Pesan &rarr;</a>
             </div>
+
+            <div class="hero-social" aria-label="Tautan Profil">
+              <a href="https://github.com/Treaaaaaa" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
+              <a href="https://www.instagram.com/alfisyahrr.0/" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                <span>Instagram</span>
+              </a>
+              <a href="https://wa.me/6281210042239?s=t" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                <span>WhatsApp</span>
+              </a>
+            </div>
           </div>
 
           <div class="hero-image">
-            <img src="assets/img/profile.webp" alt="Foto Profil Muhammad Ridho Alfiansyah" width="300" height="300" class="portrait-img" loading="eager">
+            <div class="portrait-frame">
+              <img src="assets/img/profile.webp" alt="Foto Profil Muhammad Ridho Alfiansyah" width="400" height="500" class="portrait-img" loading="eager">
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- 3. Tentang Saya -->
-    <section id="about">
+    <section id="about" class="section-alt">
       <div class="container">
-        <h2>Tentang Saya</h2>
-        <div class="grid-2">
-          <div>
+        <div class="section-head">
+          <h2>Tentang Saya</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story">
             <p>
               Saya adalah mahasiswa Program Studi Sistem Informasi. Minat saya berakar pada titik temu antara proses bisnis dan rekayasa perangkat lunak modern.
             </p>
@@ -70,18 +94,36 @@
               Melalui program EKSIS, kita membangun fondasi web secara runtut: menyusun struktur semantik HTML5, menata tampilan responsif dengan CSS modern, menambahkan logika interaktif via JavaScript, serta menghubungkan data form langsung ke cloud database Supabase dan publikasi ke Vercel.
             </p>
           </div>
-          <div style="display:flex; flex-direction:column; gap:1.25rem;">
-            <div>
-              <strong style="display:block; font-size:0.8rem; color:var(--muted); text-transform:uppercase;">Program Studi</strong>
-              <span style="font-size:1.1rem; font-weight:600;">Sistem Informasi</span>
+
+          <div class="about-specs">
+            <div class="spec-card">
+              <div class="spec-icon" aria-hidden="true">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div>
+                <strong>Program Studi</strong>
+                <span>Sistem Informasi</span>
+              </div>
             </div>
-            <div>
-              <strong style="display:block; font-size:0.8rem; color:var(--muted); text-transform:uppercase;">Fokus Studi</strong>
-              <span style="font-size:1.1rem; font-weight:600;">Fullstack Web &amp; Cloud Database</span>
+
+            <div class="spec-card">
+              <div class="spec-icon" aria-hidden="true">
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <div>
+                <strong>Fokus Studi</strong>
+                <span>Fullstack Web &amp; Cloud Database</span>
+              </div>
             </div>
-            <div>
-              <strong style="display:block; font-size:0.8rem; color:var(--muted); text-transform:uppercase;">Program</strong>
-              <span style="font-size:1.1rem; font-weight:600;">EKSIS 2026</span>
+
+            <div class="spec-card">
+              <div class="spec-icon" aria-hidden="true">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <div>
+                <strong>Program</strong>
+                <span>EKSIS 2026</span>
+              </div>
             </div>
           </div>
         </div>
@@ -89,19 +131,33 @@
     </section>
 
     <!-- 4. Keahlian & Perkakas -->
-    <section id="skills" class="section-alt">
+    <section id="skills">
       <div class="container">
-        <h2>Keahlian &amp; Perkakas</h2>
-        <div>
+        <div class="section-head">
+          <h2>Keahlian &amp; Perkakas</h2>
+        </div>
+
+        <div class="skills-grid">
           <div class="skill-row">
+            <div class="skill-icon" aria-hidden="true">
+              <i class="fa-solid fa-code"></i>
+            </div>
             <strong>Frontend</strong>
             <span>HTML5 Semantik, CSS3 Modern, Flexbox, Responsive Design, Vanilla JavaScript (DOM &amp; Web Storage).</span>
           </div>
+
           <div class="skill-row">
+            <div class="skill-icon" aria-hidden="true">
+              <i class="fa-solid fa-database"></i>
+            </div>
             <strong>Cloud Backend &amp; DB</strong>
             <span>Supabase (PostgreSQL Cloud, Row Level Security, Realtime REST API).</span>
           </div>
-          <div class="skill-row" style="margin-bottom:0;">
+
+          <div class="skill-row">
+            <div class="skill-icon" aria-hidden="true">
+              <i class="fa-solid fa-code-branch"></i>
+            </div>
             <strong>Workflow &amp; CI/CD</strong>
             <span>Git, GitHub, Vercel Deployment, AI-Assisted Prompting &amp; Code Review.</span>
           </div>
@@ -110,44 +166,69 @@
     </section>
 
     <!-- 5. Project Pilihan -->
-    <section id="projects">
+    <section id="projects" class="section-alt">
       <div class="container">
-        <h2>Project Pilihan</h2>
-        <div>
-          <article class="card">
-            <div style="display:flex; justify-content:space-between; margin-bottom:0.5rem; font-weight:700;">
-              <h3>Portofolio Pribadi Modern Fullstack</h3>
-              <span style="font-size:0.85rem; color:var(--muted); font-weight:400;">Project EKSIS</span>
-            </div>
-            <p>
-              Website portofolio yang dilengkapi fitur dark mode persisten, formulir kontak terhubung langsung ke database Supabase secara asinkron (AJAX/Fetch), dan dideploy otomatis via Vercel.
-            </p>
-            <div class="project-tags" style="margin-top:0.75rem;">
-              <span class="tech-tag">HTML5</span>
-              <span class="tech-tag">CSS3</span>
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">Supabase</span>
-              <span class="tech-tag">Vercel</span>
+        <div class="section-head">
+          <h2>Project Pilihan</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card">
+            <a href="#contact" class="project-thumb" aria-label="Lihat bagian kontak dan buku tamu portofolio">
+              <img src="assets/img/thumb-portfolio.webp" alt="Preview Portofolio Pribadi Modern Fullstack" width="960" height="600" loading="lazy">
+            </a>
+
+            <div class="project-body">
+              <div class="project-header">
+                <h3>Portofolio Pribadi Modern Fullstack</h3>
+                <span class="project-badge">Project EKSIS</span>
+              </div>
+              <p>
+                Website portofolio yang dilengkapi fitur dark mode persisten, formulir kontak terhubung langsung ke database Supabase secara asinkron (AJAX/Fetch), dan dideploy otomatis via Vercel.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Supabase</span>
+                <span class="tech-tag">Vercel</span>
+              </div>
+              <div class="project-actions">
+                <a href="#contact" class="btn btn-sm">Coba Buku Tamu &darr;</a>
+                <a href="https://github.com/Treaaaaaa/eksis-portfolio" target="_blank" rel="noopener noreferrer" class="btn-link btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
             </div>
           </article>
 
-          <article class="card">
-            <div style="display:flex; justify-content:space-between; margin-bottom:0.5rem; font-weight:700;">
-              <h3><a href="capylingo/index.html">CapyLingo — Belajar Bahasa Interaktif</a></h3>
-              <span style="font-size:0.85rem; color:var(--muted); font-weight:400;">Web App</span>
-            </div>
-            <p>
-              Aplikasi web pembelajaran Bahasa Inggris, Jepang, dan Mandarin yang bekerja offline dengan eksplorer kamus kosakata, kurikulum bertingkat, pilihan tema, serta mini-game interaktif.
-            </p>
-            <div class="project-tags" style="margin-top:0.75rem;">
-              <span class="tech-tag">HTML5</span>
-              <span class="tech-tag">CSS3</span>
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">Offline Web App</span>
-            </div>
-            <div class="project-actions">
-              <a href="capylingo/index.html" class="btn btn-sm">Buka CapyLingo &rarr;</a>
-              <a href="https://github.com/Treaaaaaa/capylingo" target="_blank" rel="noopener noreferrer" class="btn-link btn-sm">GitHub</a>
+          <article class="card project-card">
+            <a href="capylingo/index.html" class="project-thumb" aria-label="Buka aplikasi CapyLingo">
+              <img src="assets/img/thumb-capylingo.webp" alt="Preview Aplikasi CapyLingo" width="960" height="600" loading="lazy">
+            </a>
+
+            <div class="project-body">
+              <div class="project-header">
+                <h3><a href="capylingo/index.html">CapyLingo — Belajar Bahasa Interaktif</a></h3>
+                <span class="project-badge">Web App</span>
+              </div>
+              <p>
+                Aplikasi web pembelajaran Bahasa Inggris, Jepang, dan Mandarin yang bekerja offline dengan eksplorer kamus kosakata, kurikulum bertingkat, pilihan tema, serta mini-game interaktif.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Offline Web App</span>
+              </div>
+              <div class="project-actions">
+                <a href="capylingo/index.html" class="btn btn-sm">Buka CapyLingo &rarr;</a>
+                <a href="https://github.com/Treaaaaaa/capylingo" target="_blank" rel="noopener noreferrer" class="btn-link btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
             </div>
           </article>
         </div>
@@ -155,9 +236,11 @@
     </section>
 
     <!-- 6. Kontak -->
-    <section id="contact" class="section-alt">
+    <section id="contact">
       <div class="container">
-        <h2>Kontak</h2>
+        <div class="section-head">
+          <h2>Kontak</h2>
+        </div>
 
         <!-- Alert Notifikasi Interaktif -->
         <div id="contact-alert" class="alert" style="display: none;" role="alert">
@@ -165,44 +248,44 @@
           <button id="close-alert" class="alert-close" type="button" aria-label="Tutup notifikasi">&times;</button>
         </div>
 
-        <div class="grid-2">
+        <div class="contact-grid">
           <!-- Formulir -->
           <form id="contact-form" novalidate>
             <div class="form-group">
               <label for="name">Nama Lengkap</label>
-              <input 
-                type="text" 
-                id="name" 
-                name="name" 
-                placeholder="Contoh: Budi Santoso" 
-                required 
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Contoh: Budi Santoso"
+                required
                 maxlength="100"
               >
             </div>
 
             <div class="form-group">
               <label for="email">Alamat Email</label>
-              <input 
-                type="email" 
-                id="email" 
-                name="email" 
-                placeholder="nama@domain.com" 
-                required 
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="nama@domain.com"
+                required
                 maxlength="100"
               >
             </div>
 
             <div class="form-group">
-              <div style="display:flex; justify-content:space-between; align-items:baseline;">
+              <div class="label-row">
                 <label for="message">Isi Pesan</label>
-                <span id="char-count" style="font-size:0.8rem; color:var(--muted);">0 / 1000</span>
+                <span id="char-count">0 / 1000</span>
               </div>
-              <textarea 
-                id="message" 
-                name="message" 
-                placeholder="Tuliskan pesan atau tanggapan kamu..." 
-                rows="4" 
-                required 
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tuliskan pesan atau tanggapan kamu..."
+                rows="4"
+                required
                 maxlength="1000"
               ></textarea>
             </div>
@@ -212,10 +295,15 @@
 
           <!-- Daftar Pesan Pengunjung -->
           <div id="guestbook">
-            <h3 style="margin-bottom:0.35rem;">Pesan Terbaru</h3>
-            <p style="font-size:0.85rem; margin-bottom:1.25rem;">
-              Terhubung ke Supabase Cloud. Alamat email disamarkan demi privasi data.
-            </p>
+            <div class="guestbook-head">
+              <h3>
+                <span class="live-dot" aria-hidden="true"></span>
+                <span>Pesan Terbaru</span>
+              </h3>
+              <p>
+                Terhubung ke Supabase Cloud. Alamat email disamarkan demi privasi data.
+              </p>
+            </div>
 
             <div class="message-list" id="message-list">
               <p style="font-style:italic; color:var(--muted);">Memuat pesan...</p>
@@ -230,14 +318,15 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-content">
-        <div>
-          <strong>Muhammad Ridho Alfiansyah</strong> Program EKSIS 2026
+        <div class="footer-brand">
+          <strong>Muhammad Ridho Alfiansyah</strong>
+          <span>Program EKSIS 2026</span>
         </div>
         <div class="footer-links">
           <a href="https://wa.me/6281210042239?s=t" target="_blank" rel="noopener noreferrer" title="WhatsApp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
           <a href="https://www.instagram.com/alfisyahrr.0/" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
           <a href="https://github.com/Treaaaaaa" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="#hero" style="text-decoration: underline;">Kembali ke Atas</a>
+          <a href="#hero" class="back-top">Kembali ke Atas &uarr;</a>
         </div>
       </div>
     </div>

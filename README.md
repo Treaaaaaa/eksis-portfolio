@@ -29,7 +29,9 @@ IAN/
     ├── js/
     │   └── main.js          # Logika interaktif & koneksi Supabase
     └── img/
-        └── profile.webp     # Foto profil teroptimasi
+        ├── profile.webp     # Foto profil teroptimasi
+        ├── thumb-portfolio.webp
+        └── thumb-capylingo.webp
 ```
 
 ## Menjalankan Proyek Secara Lokal
