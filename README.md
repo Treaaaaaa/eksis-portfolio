@@ -20,6 +20,9 @@ IAN/
 ├── .gitignore               # Konfigurasi file yang diabaikan Git
 ├── supabase/
 │   └── schema.sql           # Skrip DDL tabel & RLS Supabase
+├── capylingo/
+│   ├── index.html           # Aplikasi web interaktif CapyLingo
+│   └── capylingo-redesign.css
 └── assets/
     ├── css/
     │   └── style.css        # Stylesheet utama & variabel tema

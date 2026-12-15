@@ -400,6 +400,12 @@ section {
   transform: translateY(0) scale(0.98);
 }
 
+.btn-sm {
+  min-height: 2.35rem;
+  padding: 0.45rem 0.95rem;
+  font-size: 0.85rem;
+}
+
 /* 8. Tentang Saya */
 #about .grid-2 > div:last-child {
   background: var(--surface);
@@ -523,12 +529,25 @@ section {
   margin-bottom: 0;
 }
 
-#projects .card > div:last-child {
+#projects .card > .project-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem;
-  margin-top: auto !important;
-  padding-top: 1.25rem;
+  margin-top: 0 !important;
+  padding-top: 1.15rem;
+}
+
+#projects .card > .project-tags:not(:last-child) {
+  padding-bottom: 1rem;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
 }
 
 .tech-tag {
